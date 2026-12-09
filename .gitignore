@@ -1,11 +1,4 @@
-# Generated directories:
-.nyc_output/
-coverage/
+target/
 dist/
-node_modules
-dist
-*.log
-.env
-idea/
-.DS_Store
 *.wox
+.DS_Store

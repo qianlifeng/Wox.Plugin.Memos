@@ -2,20 +2,34 @@
   "Id": "66c21ce1-f296-49dd-b75b-f05e76743c93",
   "Name": "Memos",
   "Author": "qianlifeng",
-  "Version": "0.0.1",
-  "MinWoxVersion": "2.0.0",
+  "Version": "1.0.0",
+  "MinWoxVersion": "2.5.2",
   "Description": "i18n:plugin_description",
   "Icon": "relative:images/app.png",
   "TriggerKeywords": [
     "memos"
   ],
-  "Runtime": "nodejs",
-  "Entry": "index.js",
+  "Runtime": "WASM",
+  "Website": "https://github.com/qianlifeng/Wox.Plugin.Memos",
+  "Entry": "wox_plugin_memos.wasm",
   "SupportedOS": [
     "windows",
     "linux",
     "darwin"
   ],
+  "Lifecycle": {
+    "Mode": "on_demand"
+  },
+  "Permissions": {
+    "Network": [
+      "demo.usememos.com"
+    ],
+    "AllowCustomNetwork": true,
+    "Capabilities": [
+      "open_url",
+      "clipboard_write"
+    ]
+  },
   "Commands": [
     {
       "Command": "create",
@@ -64,6 +78,10 @@
       "setting_token_tooltip": "Get Access Token from Memos settings",
       "unconfigured_title": "Memos Not Configured",
       "unconfigured_subtitle": "Please configure server URL and access token in plugin settings",
+      "permission_required_title": "Allow access to {host}",
+      "permission_required_subtitle": "Press Enter to grant Memos permission to connect to your server",
+      "action_grant_network": "Allow Network Access",
+      "permission_reason": "Connect to your configured Memos server",
       "create_title": "Create memo: %s",
       "create_subtitle": "Press Enter to create memo",
       "search_title": "Search memos",
@@ -99,6 +117,10 @@
       "setting_token_tooltip": "在 Memos 设置中获取 Access Token",
       "unconfigured_title": "Memos 未配置",
       "unconfigured_subtitle": "请在插件设置中配置服务器地址和访问令牌",
+      "permission_required_title": "允许访问 {host}",
+      "permission_required_subtitle": "按 Enter 授权 Memos 连接到你的服务器",
+      "action_grant_network": "允许网络访问",
+      "permission_reason": "连接到你配置的 Memos 服务器",
       "create_title": "创建备忘录: %s",
       "create_subtitle": "按 Enter 创建备忘录",
       "search_title": "搜索备忘录",
