@@ -2,7 +2,7 @@
   "Id": "66c21ce1-f296-49dd-b75b-f05e76743c93",
   "Name": "Memos",
   "Author": "qianlifeng",
-  "Version": "1.0.0",
+  "Version": "1.1.0",
   "MinWoxVersion": "2.5.2",
   "Description": "i18n:plugin_description",
   "Icon": "relative:images/app.png",
@@ -68,6 +68,28 @@
       }
     }
   ],
+  "Widgets": [
+    {
+      "Id": "recent-memos",
+      "Name": "i18n:widget_memos_name",
+      "Description": "i18n:widget_memos_description",
+      "Template": "list",
+      "Title": "i18n:widget_memos_name",
+      "TitleIcon": "relative:images/app.png",
+      "RefreshIntervalSeconds": 300,
+      "SettingDefinitions": [
+        {
+          "Type": "textbox",
+          "Value": {
+            "Key": "tag",
+            "Label": "i18n:widget_tag_label",
+            "Tooltip": "i18n:widget_tag_tooltip",
+            "DefaultValue": ""
+          }
+        }
+      ]
+    }
+  ],
   "I18n": {
     "en_US": {
       "plugin_description": "Memos - View list, search, and create memos",
@@ -106,7 +128,14 @@
       "property_tags": "Tags",
       "property_created": "Created",
       "property_attachments": "Attachments",
-      "property_length": "Length"
+      "property_length": "Length",
+      "widget_memos_name": "Recent Memos",
+      "widget_memos_description": "Show your latest Memos notes and open them in the browser.",
+      "widget_tag_label": "Tag Filter",
+      "widget_tag_tooltip": "Optional tag name to filter memos (with or without #).",
+      "widget_empty_filtered_subtitle": "No memos match the configured tag filter.",
+      "widget_open_memo": "Open {title}",
+      "widget_grant_subtitle": "Grant network access to connect to your Memos server."
     },
     "zh_CN": {
       "plugin_description": "Memos - 查看列表，搜索和创建备忘录",
@@ -145,7 +174,14 @@
       "property_tags": "标签",
       "property_created": "创建时间",
       "property_attachments": "附件",
-      "property_length": "长度"
+      "property_length": "长度",
+      "widget_memos_name": "最近备忘录",
+      "widget_memos_description": "展示最近的 Memos 备忘录并一键打开。",
+      "widget_tag_label": "标签筛选",
+      "widget_tag_tooltip": "可选，按标签筛选备忘录（可带或不带 #）。",
+      "widget_empty_filtered_subtitle": "当前标签筛选下没有匹配的备忘录。",
+      "widget_open_memo": "打开 {title}",
+      "widget_grant_subtitle": "授权网络访问以连接到你的 Memos 服务器。"
     }
   }
 }
