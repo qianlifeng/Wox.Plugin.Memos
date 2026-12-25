@@ -5,7 +5,7 @@
   "Version": "1.1.1",
   "MinWoxVersion": "2.5.2",
   "Description": "i18n:plugin_description",
-  "Icon": "relative:images/app.png",
+  "Icon": "relative:images/app.svg",
   "TriggerKeywords": [
     "memos"
   ],
@@ -75,7 +75,7 @@
       "Description": "i18n:widget_memos_description",
       "Template": "list",
       "Title": "i18n:widget_memos_name",
-      "TitleIcon": "relative:images/app.png",
+      "TitleIcon": "relative:images/app.svg",
       "RefreshIntervalSeconds": 300,
       "SettingDefinitions": [
         {
